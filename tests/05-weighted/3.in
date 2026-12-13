@@ -1,0 +1,3 @@
+ADD_NODE big 4
+ADD_NODE small 1
+LOAD 5000

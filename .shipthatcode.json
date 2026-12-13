@@ -1,0 +1,54 @@
+{
+  "course": "build-consistent-hashing",
+  "language": "cpp",
+  "language_id": 1054,
+  "entrypoint": "main.cpp",
+  "version": 1,
+  "content_hash": "fa9d5f0b86d2b89c",
+  "lessons": [
+    {
+      "slug": "why-ch",
+      "tests_hash": "170784624bbb"
+    },
+    {
+      "slug": "the-ring",
+      "tests_hash": "d910b6de5297"
+    },
+    {
+      "slug": "vnodes",
+      "tests_hash": "09aae891b8c0"
+    },
+    {
+      "slug": "rebalance",
+      "tests_hash": "46db3cab7862"
+    },
+    {
+      "slug": "weighted",
+      "tests_hash": "b7de1d0bf64b"
+    },
+    {
+      "slug": "replication",
+      "tests_hash": "ce03be117349"
+    },
+    {
+      "slug": "rendezvous",
+      "tests_hash": "ff4096d4b997"
+    },
+    {
+      "slug": "full-ch",
+      "tests_hash": "5ce6f0a85cb3"
+    },
+    {
+      "slug": "jump-consistent-hash",
+      "tests_hash": "0e33f52caff8"
+    },
+    {
+      "slug": "maglev-hashing",
+      "tests_hash": "c996a91c9a09"
+    },
+    {
+      "slug": "bounded-load-consistent-hashing",
+      "tests_hash": "2f5ac9b915f5"
+    }
+  ]
+}

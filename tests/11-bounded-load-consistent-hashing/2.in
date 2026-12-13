@@ -1,0 +1,8 @@
+CAP
+ASSIGN foo
+LOADS
+RELEASE foo
+ADD_NODE solo
+ASSIGN foo
+ASSIGN bar
+LOADS

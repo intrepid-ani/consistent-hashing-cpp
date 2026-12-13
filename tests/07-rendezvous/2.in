@@ -1,0 +1,6 @@
+LOOKUP foo
+TOP foo 2
+LOAD 5
+ADD_NODE solo
+LOOKUP anything
+TOP anything 3
