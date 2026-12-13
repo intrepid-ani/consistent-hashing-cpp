@@ -7,9 +7,12 @@
 using namespace std;
 
 static long hsum(const string &s) {
-    // TODO: the sum of the byte values of s (bytes, not characters)
-    (void)s;
-    return 0;
+
+    long result = 0;
+    for (unsigned char i : s) {
+        result += i;
+    }
+    return result;
 }
 
 int main() {
@@ -21,6 +24,7 @@ int main() {
         string cmd;
         if (!(in >> cmd))
             continue;
+
         if (cmd == "KEYS") {
             keys.clear();
             string k;
@@ -28,17 +32,31 @@ int main() {
                 keys.push_back(k);
             sort(keys.begin(), keys.end());
         } else if (cmd == "BEFORE") {
+            before.clear();
             long n;
             in >> n;
-            // TODO: remember each key's bucket in `before`, then print "<key>: <bucket>"
-            // for every key in sorted order
-            (void)n;
-            (void)before;
+
+            for (const string &key : keys) {
+                long hash = hsum(key);
+                before.push_back(hash % n);
+                cout << key << ": " << hash % n << endl;
+            }
         } else if (cmd == "AFTER") {
             long n;
             in >> n;
+            long moved = 0;
             // TODO: print every key's new bucket, then moved=<how many differ from `before`>
-            (void)n;
+            for (int i = 0; i < keys.size(); i++) {
+                long currHash = hsum(keys[i]);
+                long routedAt = currHash % n;
+
+                cout << keys[i] << ": " << routedAt << endl;
+
+                if (routedAt != before[i])
+                    moved += 1;
+            }
+
+            cout << "moved=" << moved << endl;
         }
     }
     return 0;
